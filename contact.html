@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body dir="ltr">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><span class="logo-bold">Port</span>folio</div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h1>Get in touch</h1>
+          <p class="lead">تواصل معي للمشاريع، الاستشارات أو أي استفسار — سأرد بأسرع وقت ممكن.</p>
+
+          <ul class="info-list">
+            <li><strong>Email:</strong> al7557943@gmail.com</li>
+            <li><strong>Phone:</strong> +20 1006441928</li>
+            <li><strong>Location:</strong> farseys - banha - elqalyubia</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <label>الاسم
+            <input type="text" name="name" required>
+          </label>
+
+          <label>البريد الإلكتروني
+            <input type="email" name="email" required>
+          </label>
+
+          <label>الرسالة
+            <textarea name="message" rows="6" required></textarea>
+          </label>
+
+          <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year4"></span> Ali — Contact</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year4').textContent = new Date().getFullYear();</script>
+</body>
+</html> 

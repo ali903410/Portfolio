@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body dir="ltr">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><span class="logo-bold">Port</span>folio</div>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="service.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hello">Hello, I'm <strong>Ali Mohamed</strong></p>
+          <h1 class="title">Front-end Developer</h1>
+          <p class="subtitle">I build fast, responsive, and modern websites.</p>
+
+          <div class="hero-actions">
+            <a href="projects.html" class="btn primary">View My Work</a>
+            <a href="contact.html" class="btn outline">Contact Me</a>
+          </div>
+
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/ali-mohamed-084a2a364?utm_source=share_via&utm_content=profile&utm_medium=member_android" aria-label="linkedin" class="social"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/ali903410" aria-label="github" class="social"><i class="fab fa-github"></i></a>
+            <a href="https://www.facebook.com/share/16h2HrYng4/" aria-label="facebook" class="social"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/alimooo1111/" aria-label="instagram" class="social"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/201006441928" aria-label="whatsApp" class="social"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <div class="glow-ring">
+            <img src="ph.jpg" alt="Ali mohamed" class="profile">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ali Mohamed — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

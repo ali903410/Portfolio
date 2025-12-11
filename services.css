@@ -1,0 +1,46 @@
+/* basic resets and palette */
+:root{
+  --bg1:#071733; --bg2:#0b2548; --card:#071a36; --accent:#3b6eff; --text:#eaf0ff; --muted:#9eb0d6;
+  font-family:Inter, system-ui, Arial, sans-serif;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background: linear-gradient(180deg,var(--bg1), var(--bg2));
+  color:var(--text);
+  min-height:100vh;
+}
+.container{width:min(1100px,94%); margin:0 auto}
+
+.site-header{
+  padding:16px 0; border-bottom:1px solid rgba(255,255,255,0.04);
+  display:flex; align-items:center; justify-content:center;
+}
+.header-inner{display:flex; align-items:center; justify-content:space-between}
+.logo-bold{color:var(--accent)}
+.nav a{color:var(--muted); text-decoration:none; margin-inline:12px}
+.nav a.active, .nav a:hover{color:var(--text)}
+
+.services-hero{padding:48px 0}
+.page-title{font-size:32px; margin:6px 0 8px; color:var(--accent)}
+.lead{color:var(--muted); margin:0 0 28px}
+
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+@media(max-width:800px){ .services-grid{grid-template-columns:1fr} }
+
+.service-card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  padding:20px;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 8px 24px rgba(2,8,23,0.5);
+}
+.card-icon{font-size:28px; display:inline-block; margin-bottom:10px}
+.service-card h3{margin:0 0 8px; font-size:18px; color:var(--text)}
+.service-card p{margin:0; color:var(--muted); line-height:1.5}
+
+.site-footer{padding:20px 0; border-top:1px solid rgba(255,255,255,0.03); margin-top:48px; text-align:center; color:var(--muted)}

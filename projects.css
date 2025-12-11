@@ -1,0 +1,57 @@
+:root{--bg1:#071733; --bg2:#05203e; --muted:#9fb3da; --text:#eaf0ff; --accent:#3b6eff; font-family:Inter, Arial, sans-serif}
+*{box-sizing:border-box}
+body{margin:0; background:linear-gradient(180deg,var(--bg1),var(--bg2)); color:var(--text)}
+.container{width:min(1100px,94%); margin:0 auto}
+.site-header{padding:16px 0; border-bottom:1px solid rgba(255,255,255,0.03)}
+.header-inner{display:flex; align-items:center; justify-content:space-between}
+.nav a{color:var(--muted); margin-inline:12px; text-decoration:none}
+.nav a.active, .nav a:hover{color:var(--text)}
+.projects-section{padding:44px 0}
+.page-title{color:var(--accent); margin:0 0 8px; font-size:30px}
+.lead{color:var(--muted); margin:0 0 24px}
+
+/* grid */
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+@media(max-width:1000px){ .projects-grid{grid-template-columns:repeat(2,1fr)} }
+@media(max-width:700px){ .projects-grid{grid-template-columns:1fr} }
+
+.project-card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:12px; overflow:hidden; border:1px solid rgba(255,255,255,0.03);
+  display:flex; flex-direction:column; min-height:220px;
+}
+.thumb{height:140px; background-size:cover; background-position:center}
+.card-body{padding:12px 14px; display:flex; flex-direction:column; gap:8px}
+.card-body h3{margin:0; font-size:16px}
+.card-body p{margin:0; color:var(--muted); font-size:14px}
+.card-actions{margin-top:auto; display:flex; gap:10px}
+.link{color:var(--accent); text-decoration:none; font-weight:700}
+.site-footer{padding:18px 0; text-align:center; color:var(--muted); border-top:1px solid rgba(255,255,255,0.03); margin-top:36px}
+
+
+.logo{font-weight:700; color:var(--text)}
+.logo-bold{color:var(--accent)}
+
+.card-actions{margin-top:auto; display:flex; gap:10px }
+
+.card-actions a{
+  background-color: #3b6eff;
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-actions a:hover{
+  background-color: #5aa0ff;
+
+}
